@@ -86,6 +86,10 @@
   → 卡片不掛狀態列，改在 `#statusMsg`（grep `id="statusMsg"`）顯示一行中性灰
   「資料狀態：查詢失敗（未知）」（語意見「改動注意」第 5 條）
 
+- 每日決策卡 `loadDayCard()`（grep `function loadDayCard`，2026-12-25）：解鎖後在標題與六張卡之間建 iframe 載入
+  `/taiwan-stock-news/card.html`，高度走 `{t:"card-h"}` 訊息（驗同源與來源視窗）。內容、規格、產生流程全在
+  taiwan-stock-news `docs/decision-card.md`，本站不放任何判斷邏輯。≤640px 時標題與外距收小，讓決策卡落在第一屏。
+
 ## 六張卡（`index.html` grep `const PROJECTS`；2026-09-26 由五張加到六張）
 
 | 卡片 | 連往 |
